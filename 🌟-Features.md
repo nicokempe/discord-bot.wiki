@@ -2,7 +2,6 @@
 ### **Discord Bot **(**[/bot](https://github.com/NicoKempeEU/discord-bot/tree/main/bot)**)
 * Backup System
 
-
 ## 🌙 Planned Features
 ### **Discord Bot **(**[/bot](https://github.com/NicoKempeEU/discord-bot/tree/main/bot)**)
 * Maintenance System
@@ -31,6 +30,7 @@
     * Channel Command
   * Dynamic Ticket channels
   * Ticket support permissions
+* Module System
 
 ### **Online Control panel **(**[/website](https://github.com/NicoKempeEU/discord-bot/tree/main/website)**)
 * Authentication
@@ -64,6 +64,7 @@
   * Feedback options
     * Discord private chat
     * E-Mail 
+* Module System
 
 ## ❌ Cancelled
 ### **Discord Bot **(**[/bot](https://github.com/NicoKempeEU/discord-bot/tree/main/bot)**)
