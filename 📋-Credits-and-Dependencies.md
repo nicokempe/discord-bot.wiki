@@ -1,0 +1,3 @@
+- **[Vue.js](https://vuejs.org/)** and **[Tailwind CSS](https://tailwindcss.com/)** are used to build the **[FrontEnd](https://github.com/NicoKempeEU/discord-bot/blob/main/website)**.
+- **[Express.js](https://expressjs.com/)** is used to build the **[BackEnd](https://github.com/NicoKempeEU/discord-bot/blob/main/server)**.
+- **[Java](https://java.com/)** and the **[Java Discord API](https://github.com/DV8FromTheWorld/JDA)** are used to build the **[Discord Bot](https://github.com/NicoKempeEU/discord-bot/blob/main/bot)**
